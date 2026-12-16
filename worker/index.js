@@ -15,14 +15,16 @@ async function convexQuery(convexUrl, path, args) {
 }
 
 // Also used by the vite dev middleware (vite.config.js) so /inspo.json works in dev.
-// Merges the named collections into one list, newest first.
-export async function fetchInspo(convexUrl, collectionNames) {
-	const collections = await convexQuery(convexUrl, 'collections:listWithCounts', {});
-
+// Merges the given collections into one list, newest first. Reads anonymously,
+// so each collection must be shared ("anyone with link") in re-collect; a
+// private or missing one comes back from collections:get as null.
+export async function fetchInspo(convexUrl, collectionIds) {
+	const names = [];
 	const items = [];
-	for (const name of collectionNames) {
-		const collection = collections.find((c) => c.name === name);
-		if (!collection) throw new Error(`collection "${name}" not found`);
+	for (const id of collectionIds) {
+		const collection = await convexQuery(convexUrl, 'collections:get', { id });
+		if (!collection) throw new Error(`collection ${id} not found or not shared`);
+		names.push(collection.name);
 
 		const collectionItems = await convexQuery(convexUrl, 'items:listByCollection', {
 			collectionId: collection._id
@@ -32,7 +34,7 @@ export async function fetchInspo(convexUrl, collectionNames) {
 			if (!items.some((existing) => existing.id === item._id)) {
 				items.push({
 					id: item._id,
-					collection: name,
+					collection: collection.name,
 					type: item.type,
 					title: item.title,
 					url: item.url,
@@ -49,7 +51,7 @@ export async function fetchInspo(convexUrl, collectionNames) {
 
 	return {
 		updatedAt: Date.now(),
-		collections: collectionNames,
+		collections: names,
 		items
 	};
 }
@@ -89,14 +91,14 @@ export async function fetchGithub(username) {
 	};
 }
 
-function collectionNames(env) {
-	return env.INSPO_COLLECTIONS.split(',').map((name) => name.trim());
+function collectionIds(env) {
+	return env.INSPO_COLLECTIONS.split(',').map((id) => id.trim());
 }
 
 const SOURCES = {
 	inspo: {
 		path: '/inspo.json',
-		fetch: (env) => fetchInspo(env.CONVEX_URL, collectionNames(env))
+		fetch: (env) => fetchInspo(env.CONVEX_URL, collectionIds(env))
 	},
 	github: {
 		path: '/github.json',

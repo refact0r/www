@@ -17,7 +17,10 @@
 		"crons": ["0 9 * * *"]
 	},
 	"vars": {
-		"INSPO_COLLECTIONS": "web design, visual art",
+		// re-collect collection ids (from each collection's /collections/<id> link),
+		// in order; each must be shared ("anyone with link") so the worker can read
+		// it without a token. Currently: web design, visual art
+		"INSPO_COLLECTIONS": "WEB_DESIGN_ID, VISUAL_ART_ID",
 		"GITHUB_USERNAME": "refact0r"
 	}
 	// CONVEX_URL is a secret: `wrangler secret put CONVEX_URL` (and .dev.vars locally)

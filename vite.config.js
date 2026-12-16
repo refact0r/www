@@ -77,7 +77,7 @@ function workerDev() {
 				devVars.CONVEX_URL,
 				wranglerVars()
 					.INSPO_COLLECTIONS.split(',')
-					.map((name) => name.trim())
+					.map((id) => id.trim())
 			);
 		},
 		'/github.json': async () => {

@@ -14,7 +14,7 @@ My personal website/portfolio/blog. Includes about, projects, blog posts, photos
 - `src/routes/` — route tree. Every page/layout load returns a `meta` object for SEO (rendered by `src/lib/components/PageHead.svelte`)
 - `src/content/` — mdsvex content (blog posts, projects) and images for the photos page
 - `src/lib/` — `components/` (shared Svelte components), `js/` (utilities: post loaders, icons, formatting), `assets/` (fonts, lottie animations, shiki css)
-- `worker/index.js` — serves `/inspo.json` from KV, refreshed daily by cron from the re-collect Convex deployment (`CONVEX_URL` secret + `INSPO_COLLECTION` var, see `wrangler.jsonc`). All other requests fall through to static assets. Note: plain `vite dev` doesn't run the worker — use `npx wrangler dev` to test `/inspo`
+- `worker/index.js` — serves `/inspo.json` from KV, refreshed daily by cron from the re-collect Convex deployment (`CONVEX_URL` secret + `INSPO_COLLECTIONS` var of collection ids, see `wrangler.jsonc`). It reads without a token, so those collections must be shared ("anyone with link") in re-collect. A failed refresh keeps serving the old copy and records the error under the `inspo:status` KV key. All other requests fall through to static assets. Note: plain `vite dev` doesn't run the worker — use `npx wrangler dev` to test `/inspo`
 
 ## Conventions
 
