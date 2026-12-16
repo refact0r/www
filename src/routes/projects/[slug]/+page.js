@@ -1,6 +1,6 @@
-import { nameFromPath, importOgImage } from '$lib/js/posts.js';
+import { nameFromPath, importOgImage } from '#lib/js/posts.js';
 import { error } from '@sveltejs/kit';
-import { dev } from '$app/environment';
+import { dev } from '$app/env';
 
 export async function load({ params }) {
 	const modules = import.meta.glob('/src/content/projects/*/*.md');

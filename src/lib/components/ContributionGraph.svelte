@@ -52,9 +52,9 @@
 			{/each}
 		</div>
 	</div>
-	<a class="total" href="https://github.com/{data.user}"
-		>{data.total} contributions in the last year</a
-	>
+	<a class="total" href="https://github.com/{data.user}">
+		{data.total} contributions in the last year
+	</a>
 {/if}
 
 <style>

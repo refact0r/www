@@ -7,7 +7,7 @@ date: 2024-04-09
 ---
 
 <script>
-    import CaptionImage from '$lib/components/CaptionImage.svelte';
+    import CaptionImage from '#lib/components/CaptionImage.svelte';
 </script>
 
 This strange little project started one April afternoon in 2022 when I was waiting for the bus to take me home from school. For some context, my school is unfortunately located in a way that it takes a transfer across at least two buses to get home, meaning there are multiple possible routes. Because of this, I'm always looking for the fastest route.

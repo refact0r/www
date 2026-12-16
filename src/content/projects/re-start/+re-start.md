@@ -10,7 +10,7 @@ date: 2025-07-07
 ---
 
 <script>
-    import CaptionImage from '$lib/components/CaptionImage.svelte';
+    import CaptionImage from '#lib/components/CaptionImage.svelte';
 </script>
 
 re-start is a tui-style browser startpage built with Svelte. The design was based on my [system24 discord theme](/projects/system24). Features include:

@@ -2,3 +2,8 @@
 pnpm-lock.yaml
 package-lock.json
 yarn.lock
+
+.claude
+/files
+# formatting would rewrite the code samples in posts
+/src/content

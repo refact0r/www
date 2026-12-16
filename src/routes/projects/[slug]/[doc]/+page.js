@@ -29,7 +29,7 @@ export async function load({ params }) {
 				description: `${doc.replace('-', ' ')} for ${slug}`
 			}
 		};
-	} catch (e) {
+	} catch {
 		throw error(404, 'Document not found');
 	}
 }

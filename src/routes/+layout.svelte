@@ -1,11 +1,11 @@
 <script>
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import '../app.css';
-	import '$lib/assets/fonts/space-mono.css';
-	import '$lib/assets/fonts/space-grotesk.css';
+	import '#lib/assets/fonts/space-mono.css';
+	import '#lib/assets/fonts/space-grotesk.css';
 	import { page } from '$app/state';
-	import LogoAnimated from '$lib/components/LogoAnimated.svelte';
-	import PageHead from '$lib/components/PageHead.svelte';
+	import LogoAnimated from '#lib/components/LogoAnimated.svelte';
+	import PageHead from '#lib/components/PageHead.svelte';
 	import { fly } from 'svelte/transition';
 	import { prefersReducedMotion } from 'svelte/motion';
 	import { beforeNavigate } from '$app/navigation';
@@ -94,7 +94,7 @@
 		<a class="name" href="/">refact0r</a>
 	</div>
 	<nav>
-		{#each pages as { name, path }}
+		{#each pages as { name, path } (path)}
 			<a class="nav" href={path}>
 				<Arrow /><span class="slash" aria-hidden="true">/</span>{name}
 			</a>

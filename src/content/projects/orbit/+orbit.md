@@ -10,7 +10,7 @@ aspect_ratio: tall
 ---
 
 <script>
-    import CaptionImage from '$lib/components/CaptionImage.svelte';
+    import CaptionImage from '#lib/components/CaptionImage.svelte';
 </script>
 
 Orbit is a hyperlocal networking app that helps users discover and connect with nearby professionals. It combines real-time location, AI-powered semantic search, and an intuitive interface to make networking at conferences, hackathons, and other events more seamless and engaging.

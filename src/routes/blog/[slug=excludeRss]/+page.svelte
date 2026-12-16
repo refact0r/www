@@ -1,7 +1,7 @@
 <script>
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { formatDate } from '$lib/js/utils.js';
-	import { iconMap } from '$lib/js/icons.js';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { formatDate } from '#lib/js/utils.js';
+	import { iconMap } from '#lib/js/icons.js';
 
 	let { data } = $props();
 	let { default: Content, metadata } = $derived(data.post);

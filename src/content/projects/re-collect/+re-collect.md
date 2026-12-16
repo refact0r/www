@@ -10,7 +10,7 @@ date: 2026-02-19
 ---
 
 <script>
-    import CaptionImage from '$lib/components/CaptionImage.svelte';
+    import CaptionImage from '#lib/components/CaptionImage.svelte';
 </script>
 
 re-collect is a personal visual inspiration library. It's inspired by [Are.na](https://are.na), and built on SvelteKit + Convex + R2 + Workers.

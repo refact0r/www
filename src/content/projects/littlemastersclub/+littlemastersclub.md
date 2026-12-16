@@ -10,7 +10,7 @@ date: 2024-04-15
 ---
 
 <script>
-    import CaptionImage from '$lib/components/CaptionImage.svelte';
+    import CaptionImage from '#lib/components/CaptionImage.svelte';
 </script>
 
 Little Masters Club (LMC) is a 501(c)(3) nonprofit that helps kids become learners, mentors, and leaders through community service, cultural exploration, and education. I joined a team of around 10 volunteers to build their new website. We were split between content and technical work, and I ended up becoming the tech lead for the project.

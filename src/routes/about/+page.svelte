@@ -1,6 +1,6 @@
 <script>
-	import Arrow from '$lib/components/Arrow.svelte';
-	import ContributionGraph from '$lib/components/ContributionGraph.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import ContributionGraph from '#lib/components/ContributionGraph.svelte';
 	import GithubIcon from '~icons/ph/github-logo';
 	import DiscordIcon from '~icons/ph/discord-logo';
 	import KofiIcon from '~icons/ph/coffee';
@@ -50,10 +50,10 @@
 		</div>
 	{/each} -->
 	<h2>tech</h2>
-	{#each Object.keys(content.tech) as category}
+	{#each Object.keys(content.tech) as category (category)}
 		<div class="info">
 			{category} <span class="sub" aria-hidden="true">-></span>
-			{#each content.tech[category] as item}
+			{#each content.tech[category] as item (item)}
 				{item}
 				{#if item !== content.tech[category][content.tech[category].length - 1]}
 					<span class="sub">/</span>&nbsp;
@@ -65,9 +65,9 @@
 	<ContributionGraph />
 	<h2>colophon</h2>
 	<a href="https://github.com/refact0r/www" class="external">github repo<Arrow glyph="/>" /></a>
-	<a href="https://us.umami.is/share/HwZnyuHQ5Rqz3NWf/refact0r.dev" class="external"
-		>analytics<Arrow glyph="/>" /></a
-	>
+	<a href="https://us.umami.is/share/HwZnyuHQ5Rqz3NWf/refact0r.dev" class="external">
+		analytics<Arrow glyph="/>" />
+	</a>
 	<div class="info">
 		stack <span class="sub" aria-hidden="true">-></span> sveltekit <span class="sub">/</span> mdsvex
 		<span class="sub">/</span> vite <span class="sub">/</span> cloudflare

@@ -1,5 +1,5 @@
 <script>
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 
 	let { data } = $props();
 

@@ -8,7 +8,7 @@ ogImage: 'og-image.png'
 ---
 
 <script>
-    import Image from '$lib/components/Image.svelte';
+    import Image from '#lib/components/Image.svelte';
 
     import { onMount } from 'svelte';
 

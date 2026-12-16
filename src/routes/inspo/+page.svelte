@@ -41,9 +41,9 @@
 
 <main>
 	<h1>
-		inspo{#if inspo}<span class="count" aria-label="{inspo.items.length} items"
-				>[{inspo.items.length}]</span
-			>{/if}
+		inspo{#if inspo}<span class="count" aria-label="{inspo.items.length} items">
+				[{inspo.items.length}]
+			</span>{/if}
 	</h1>
 	<p>
 		design inspiration collected from around the web. stored in
@@ -81,9 +81,9 @@
 								<div class="text-card">{item.content}</div>
 							{/if}
 							{#if item.type === 'url' && item.url}
-								<a class="caption" href={item.url} target="_blank" rel="noopener noreferrer"
-									>{hostname(item.url)}</a
-								>
+								<a class="caption" href={item.url} target="_blank" rel="noopener noreferrer">
+									{hostname(item.url)}
+								</a>
 							{:else if item.title}
 								<span class="caption">{item.title}</span>
 							{/if}

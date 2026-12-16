@@ -1,4 +1,4 @@
-import { dev } from '$app/environment';
+import { dev } from '$app/env';
 
 export function nameFromPath(path) {
 	return path.split('/').slice(-1)[0].split('.')[0].replace(/^\++/, '');

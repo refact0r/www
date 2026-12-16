@@ -10,7 +10,7 @@ date: 2025-08-31
 ---
 
 <script>
-    import CaptionImage from '$lib/components/CaptionImage.svelte';
+    import CaptionImage from '#lib/components/CaptionImage.svelte';
 </script>
 
 Forklift is an ai-powered platform that helps users find repositories, understand codebases, discover issues, and start contributing.

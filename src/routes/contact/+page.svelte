@@ -1,5 +1,5 @@
 <script>
-	import Arrow from '$lib/components/Arrow.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
 	import DiscordIcon from '~icons/ph/discord-logo';
 	import EmailIcon from '~icons/ph/envelope';
 	import CopyIcon from '~icons/ph/copy';
@@ -12,6 +12,7 @@
 	let discordCopied = $state(false);
 
 	// assembled at runtime so the address never appears in the static HTML
+	// eslint-disable-next-line svelte/prefer-writable-derived
 	let email = $state('');
 	$effect(() => {
 		email = ['hello', 'refact0r.dev'].join('@');
@@ -70,8 +71,8 @@
 	<p>ways to get in touch.</p>
 	<div class="info">
 		<EmailIcon />email <span class="sub" aria-hidden="true">-></span>
-		<a href={email ? `mailto:${email}` : undefined} class="external"
-			>{email}<Arrow glyph="/>" />
+		<a href={email ? `mailto:${email}` : undefined} class="external">
+			{email}<Arrow glyph="/>" />
 		</a>
 		<button class="copy-btn" onclick={copyEmail} aria-label="Copy email">
 			{#if emailCopied}
@@ -83,8 +84,8 @@
 	</div>
 	<div class="info">
 		<DiscordIcon />discord <span class="sub" aria-hidden="true">-></span>
-		<a href="https://discord.com/users/508863359777505290" class="external"
-			>refact0r<Arrow glyph="/>" />
+		<a href="https://discord.com/users/508863359777505290" class="external">
+			refact0r<Arrow glyph="/>" />
 		</a>
 		<button class="copy-btn" onclick={copyDiscord} aria-label="Copy Discord username">
 			{#if discordCopied}
@@ -110,8 +111,7 @@
 			placeholder="your message..."
 			aria-label="your message"
 			required
-			rows="4"
-		></textarea>
+			rows="4"></textarea>
 		<button type="submit">{status}</button>
 	</form>
 	<p class="sr-only" role="status">{announcement}</p>

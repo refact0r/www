@@ -10,7 +10,7 @@ date: 2024-06-07
 ---
 
 <script>
-    import CaptionImage from '$lib/components/CaptionImage.svelte';
+    import CaptionImage from '#lib/components/CaptionImage.svelte';
 </script>
 
 System24 is a Discord theme that mimics the aesthetics of old-school text-based user interfaces (TUIs). It was heavily inspired by the [Spicetify "text" theme](https://github.com/spicetify/spicetify-themes/tree/master/text). The theme features a monospaced font, a darkened color scheme, and sharp corners. Similar to many TUIs, each "panel" is labelled with a title and a border. The theme is completely customizable with CSS variables.

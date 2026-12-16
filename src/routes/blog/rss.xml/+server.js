@@ -1,4 +1,4 @@
-import { getPosts } from '$lib/js/posts.js';
+import { getPosts } from '#lib/js/posts.js';
 
 export const prerender = true;
 

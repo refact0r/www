@@ -1,6 +1,6 @@
 <script>
-	import Arrow from '$lib/components/Arrow.svelte';
-	import Image from '$lib/components/Image.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import Image from '#lib/components/Image.svelte';
 	import emblaCarouselSvelte from 'embla-carousel-svelte';
 
 	let { data } = $props();
@@ -69,7 +69,7 @@
 		onemblaInit={emblaInit}
 	>
 		<div class="embla__container" class:loop>
-			{#each metadata.images as image, index}
+			{#each metadata.images as image, index (image)}
 				<div
 					class="embla__slide"
 					class:tall={metadata.aspect_ratio === 'tall'}

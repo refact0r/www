@@ -1,7 +1,7 @@
 <script>
-	import Arrow from '$lib/components/Arrow.svelte';
-	import AsciiField from '$lib/components/AsciiField.svelte';
-	import LogoAnimated from '$lib/components/LogoAnimated.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import AsciiField from '#lib/components/AsciiField.svelte';
+	import LogoAnimated from '#lib/components/LogoAnimated.svelte';
 
 	let burst = $state(null);
 	let burstId = 0;

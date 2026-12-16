@@ -10,7 +10,7 @@ aspect_ratio: tall
 ---
 
 <script>
-    import CaptionImage from '$lib/components/CaptionImage.svelte';
+    import CaptionImage from '#lib/components/CaptionImage.svelte';
 </script>
 
 Demeter is a mobile farming assistant that aims to level the playing field for small farmers by providing enterprise-grade insights. It combines satellite data, weather data, market data, and environmental analysis with an AI chatbot to help farmers make informed decisions.

@@ -1,7 +1,7 @@
 <script>
-	import Arrow from '$lib/components/Arrow.svelte';
-	import { formatDate } from '$lib/js/utils.js';
-	import { iconMap } from '$lib/js/icons.js';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import { formatDate } from '#lib/js/utils.js';
+	import { iconMap } from '#lib/js/icons.js';
 	import RssIcon from '~icons/ph/rss';
 
 	let { data } = $props();
@@ -16,7 +16,7 @@
 	</div>
 
 	<div class="posts">
-		{#each data.posts as post}
+		{#each data.posts as post (post.slug)}
 			{@const Icon = iconMap[post.icon]}
 			<a href={'/blog/' + post.slug} class="link">
 				<div class="date">{formatDate(post.date)}</div>

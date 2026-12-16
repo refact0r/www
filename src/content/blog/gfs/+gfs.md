@@ -7,7 +7,7 @@ date: 2024-04-13
 ---
 
 <script>
-    import CaptionSVG from '$lib/components/CaptionSVG.svelte';
+    import CaptionSVG from '#lib/components/CaptionSVG.svelte';
     import Icon from '~icons/ph/files';
 </script>
 

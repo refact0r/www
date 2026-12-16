@@ -1,18 +1,18 @@
 <script>
-	import Arrow from '$lib/components/Arrow.svelte';
-	import Image from '$lib/components/Image.svelte';
+	import Arrow from '#lib/components/Arrow.svelte';
+	import Image from '#lib/components/Image.svelte';
 
 	let { data } = $props();
 </script>
 
 <main>
 	<h1>
-		projects<span class="count" aria-label="{data.posts.length} projects"
-			>[{data.posts.length}]</span
-		>
+		projects<span class="count" aria-label="{data.posts.length} projects">
+			[{data.posts.length}]
+		</span>
 	</h1>
 	<div class="posts">
-		{#each data.posts as post, index}
+		{#each data.posts as post, index (post.slug)}
 			<a href={'/projects/' + post.slug} class="link">
 				<Image
 					image={post.thumbnail}

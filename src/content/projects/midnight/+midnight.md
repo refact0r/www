@@ -10,7 +10,7 @@ date: 2021-10-02
 ---
 
 <script>
-    import CaptionImage from '$lib/components/CaptionImage.svelte';
+    import CaptionImage from '#lib/components/CaptionImage.svelte';
 </script>
 
 Midnight is a dark, rounded, and customizable theme for Discord. It is designed to be visually appealing but simple and performant, with minor improvements such as separated panels, animations, corner rounding, and a new font. The theme is completely customizable through CSS variables, and preset "flavors" (like catppuccin!) are available in the Github repository.
