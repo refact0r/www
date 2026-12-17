@@ -44,7 +44,7 @@
 	},
 	"type": "module",
 	"dependencies": {
-		"@fontsource/space-mono": "5.3.x",
+		"@fontsource/space-mono": "5.1.2",
 		"embla-carousel-svelte": "^8.6.0"
 	}
 }
